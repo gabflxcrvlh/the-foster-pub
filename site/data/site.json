@@ -1,0 +1,33 @@
+{
+  "name": "The Foster Pub",
+  "phone": "+351963768229",
+  "phoneDisplay": "+351 963 768 229",
+  "instagram": "https://www.instagram.com/thefoster_pub/",
+  "address": {
+    "line": "Largo da Praça do Peixe n.º 1/2",
+    "postalCode": "3800-273",
+    "city": "Aveiro",
+    "country": "Portugal",
+    "display": "Largo da Praça do Peixe n.º 1/2, 3800-273 Aveiro",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Foster+Pub+Largo+da+Pra%C3%A7a+do+Peixe+1%2F2+Aveiro"
+  },
+  "languages": ["pt", "en", "es"],
+  "defaultLanguage": "pt",
+  "hours": {
+    "note": {
+      "pt": "Horário de novembro",
+      "en": "November hours",
+      "es": "Horario de noviembre"
+    },
+    "timezone": "Europe/Lisbon",
+    "weekly": {
+      "mon": null,
+      "tue": { "open": "16:00", "close": "02:00" },
+      "wed": { "open": "16:00", "close": "02:00" },
+      "thu": { "open": "16:00", "close": "02:00" },
+      "fri": { "open": "16:00", "close": "02:00" },
+      "sat": { "open": "16:00", "close": "02:00" },
+      "sun": null
+    }
+  }
+}

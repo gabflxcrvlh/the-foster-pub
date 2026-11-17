@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="titleHome">The Foster Pub — Aveiro</title>
+    <meta
+      name="description"
+      data-i18n="metaHome"
+      content="The Foster Pub na Praça do Peixe, Aveiro. Cerveja e cocktails. Terça a sábado, 16:00–02:00."
+    />
+    <meta name="theme-color" content="#0F3D2E" />
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="The Foster Pub — Aveiro" />
+    <meta
+      property="og:description"
+      content="The Foster Pub na Praça do Peixe, Aveiro. Cerveja e cocktails. Terça a sábado, 16:00–02:00."
+    />
+    <meta property="og:image" content="assets/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Foster Pub — Aveiro" />
+    <meta
+      name="twitter:description"
+      content="The Foster Pub na Praça do Peixe, Aveiro. Cerveja e cocktails. Terça a sábado, 16:00–02:00."
+    />
+    <meta name="twitter:image" content="assets/img/og.jpg" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BarOrPub",
+        "name": "The Foster Pub",
+        "telephone": "+351963768229",
+        "url": "https://www.instagram.com/thefoster_pub/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Largo da Praça do Peixe n.º 1/2",
+          "postalCode": "3800-273",
+          "addressLocality": "Aveiro",
+          "addressCountry": "PT"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday"
+            ],
+            "opens": "16:00",
+            "closes": "02:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#conteudo" data-i18n="skip">Saltar para o conteúdo</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html#topo">
+        <img
+          src="assets/logo/logo-white.svg"
+          width="48"
+          height="64"
+          alt="The Foster Pub"
+        />
+      </a>
+      <div class="header-tools">
+        <nav class="nav" data-i18n-aria="navSections" aria-label="Secções">
+          <a class="nav-extra" href="#horario" data-i18n="navHours">Horário</a>
+          <a class="nav-extra" href="#sitio" data-i18n="navPlace">O sítio</a>
+          <a href="carta.html" data-i18n="navCarta">Carta</a>
+          <a class="nav-extra" href="#chegar" data-i18n="navArrive">Chegar</a>
+        </nav>
+        <nav class="lang" data-i18n-aria="langNav" aria-label="Idioma">
+          <button type="button" data-lang="pt">PT</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" data-lang="en">EN</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" data-lang="es">ES</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section id="topo" class="hero">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="assets/img/ext-praca-hero.webp"
+            srcset="assets/img/ext-praca-hero.webp 1280w, assets/img/ext-praca-landscape.webp 2400w"
+            sizes="100vw"
+            alt=""
+            width="1280"
+            height="960"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <div class="hero__inner">
+          <img
+            class="hero__logo"
+            src="assets/logo/logo-white-slogan.svg"
+            alt="The Foster Pub — We Love Beer"
+            width="280"
+            height="480"
+          />
+          <p class="hero__slogan">Where elegance meets good taste</p>
+          <p class="badge" data-open-badge>
+            <span class="badge__state" data-open-state data-i18n="badgeFallback">Aberto ou encerrado</span>
+            <span class="badge__today" data-open-today data-i18n="todayFallback">Terça a sábado, 16:00–02:00</span>
+          </p>
+          <p class="hero__note" data-hours-note>Horário de novembro</p>
+          <p class="hero__where">
+            Largo da Praça do Peixe n.º 1/2<br />
+            3800-273 Aveiro
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="tel:+351963768229" data-i18n="call">Ligar</a>
+            <a
+              class="btn btn--ghost"
+              href="https://www.google.com/maps/search/?api=1&query=The+Foster+Pub+Largo+da+Pra%C3%A7a+do+Peixe+1%2F2+Aveiro"
+              data-i18n="directions"
+              >Como chegar</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="horario" class="section">
+        <h2 data-i18n="hours">Horário</h2>
+        <p class="lede" data-hours-note>Horário de novembro</p>
+        <table class="hours">
+          <caption class="visually-hidden" data-i18n="hoursCaption">
+            Horário semanal
+          </caption>
+          <tbody data-hours-table>
+            <tr><th scope="row">Segunda</th><td>Encerrado</td></tr>
+            <tr><th scope="row">Terça</th><td>16:00 – 02:00</td></tr>
+            <tr><th scope="row">Quarta</th><td>16:00 – 02:00</td></tr>
+            <tr><th scope="row">Quinta</th><td>16:00 – 02:00</td></tr>
+            <tr><th scope="row">Sexta</th><td>16:00 – 02:00</td></tr>
+            <tr><th scope="row">Sábado</th><td>16:00 – 02:00</td></tr>
+            <tr><th scope="row">Domingo</th><td>Encerrado</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="sitio" class="section">
+        <h2 data-i18n="place">O sítio</h2>
+        <p class="prose" data-i18n="placeBody">
+          Pub na Praça do Peixe, em Aveiro. Cerveja de torneira, cocktails e um
+          sítio para ficar. Sem cozinha — só bebidas. We Love Beer.
+        </p>
+        <div class="photo-pair">
+          <img
+            src="assets/img/room-from-door-landscape.webp"
+            alt="Sala do Foster Pub, com bancos amarelos e bandeiras"
+            width="1920"
+            height="1440"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            src="assets/img/bar-taps-landscape.webp"
+            alt="Balcão com torneiras de cerveja e garrafeira"
+            width="1920"
+            height="1440"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            src="assets/img/vibe-guitar-wall.webp"
+            alt="Parede com guitarra e bandeiras no Foster Pub"
+            width="1440"
+            height="1920"
+            loading="lazy"
+            decoding="async"
+          />
+          <img
+            src="assets/img/vibe-telephone.webp"
+            alt="Telefone vintage na parede do pub"
+            width="1440"
+            height="1920"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </section>
+
+      <section id="assinaturas" class="section">
+        <h2 data-i18n="signatures">Assinaturas</h2>
+        <p class="prose">
+          <span data-i18n="signaturesLead">Três copos para começar.</span>
+          <a href="carta.html" data-i18n="viewCarta">Ver a carta</a>
+          <span data-i18n="signaturesTrail">com preços.</span>
+        </p>
+        <ul class="drinks">
+          <li>
+            <img
+              src="assets/img/drink-beirao-sour.webp"
+              alt="Licor Beirão sour com lima"
+              width="1440"
+              height="1920"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Beirão sour</h3>
+          </li>
+          <li>
+            <img
+              src="assets/img/drink-pornstar-martini.webp"
+              alt="Pornstar Martini no secretária vintage"
+              width="1440"
+              height="1920"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>Pornstar Martini</h3>
+          </li>
+          <li>
+            <img
+              src="assets/img/drink-oharas-stout.webp"
+              alt="Pint de O’Hara’s stout"
+              width="1440"
+              height="1920"
+              loading="lazy"
+              decoding="async"
+            />
+            <h3>O’Hara’s stout</h3>
+          </li>
+        </ul>
+      </section>
+
+      <section id="chegar" class="section">
+        <h2 data-i18n="arrive">Como chegar</h2>
+        <div class="visit">
+          <img
+            class="visit__photo"
+            src="assets/img/ext-facade-landscape.webp"
+            alt="Fachada iluminada do The Foster Pub"
+            width="1920"
+            height="1440"
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="visit__copy">
+            <p>
+              <strong>The Foster Pub</strong><br />
+              Largo da Praça do Peixe n.º 1/2<br />
+              3800-273 Aveiro
+            </p>
+            <p>
+              <a href="tel:+351963768229">+351 963 768 229</a><br />
+              <a href="https://www.instagram.com/thefoster_pub/"
+                >instagram.com/thefoster_pub</a
+              >
+            </p>
+            <a
+              class="btn btn--gold"
+              href="https://www.google.com/maps/search/?api=1&query=The+Foster+Pub+Largo+da+Pra%C3%A7a+do+Peixe+1%2F2+Aveiro"
+              data-i18n="openMap"
+              >Abrir no mapa</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        The Foster Pub · Largo da Praça do Peixe n.º 1/2, 3800-273 Aveiro ·
+        <a href="tel:+351963768229">+351 963 768 229</a>
+      </p>
+    </footer>
+
+    <div class="dock" data-i18n-aria="quickActions" aria-label="Ações rápidas">
+      <a href="tel:+351963768229" data-i18n="call">Ligar</a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=The+Foster+Pub+Largo+da+Pra%C3%A7a+do+Peixe+1%2F2+Aveiro"
+        data-i18n="directions"
+        >Como chegar</a
+      >
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

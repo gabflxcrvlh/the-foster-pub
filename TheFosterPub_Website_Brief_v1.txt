@@ -1,0 +1,242 @@
+THE FOSTER PUB — WEBSITE BRIEF v1
+Signed off: 17 Nov 2026
+
+This file replaces “Website business model thesis.txt”.
+It is the source of truth for purpose, scope, brand, menu, stack, and how we build.
+
+
+================================================================
+1. PURPOSE (LOCKED)
+================================================================
+
+The website’s job is to get someone who already heard of you
+(Maps, Instagram, walking past Praça do Peixe) to decide in under
+30 seconds: open now, worth going in, here’s the door.
+
+It is a decision page for a physical pub. Not a digital brochure,
+not a brand film, not e-commerce.
+
+Primary purpose
+  Convert intent into a visit — walk-in, tonight.
+
+A visitor lands with one of these questions. Answer them in this
+order, on a phone. Portuguese first, then English and Spanish:
+
+  1. Are they open right now?
+  2. Where exactly is it?
+  3. What’s the vibe / is it for me?
+  4. What do they pour?
+  5. How do I call / Instagram / get directions?
+
+Secondary purpose
+  Be the one canonical source Google, Instagram, and WhatsApp
+  point to: name, address, hours, phone, and the current drinks
+  menu. If GBP, Instagram, and the site disagree, the site has failed.
+
+What “good” looks like
+  On the street or on Google, someone can: see open/closed + hours,
+  tap directions or call, skim signature drinks + the full carta,
+  and trust it looks like The Foster Pub (green, gold, oval mark).
+  They do not pinch-zoom a PDF.
+
+
+================================================================
+2. WHAT v1 IS — AND IS NOT
+================================================================
+
+v1 IS
+  Fast, dark, mobile-first static site.
+  Hero (logo + hours + location above the fold on mobile).
+  Short vibe / about.
+  Opening hours.
+  Location: Praça do Peixe, Aveiro (exact NAP once confirmed).
+  Signature drinks grid (marketing, 6–8 items).
+  Full drinks carta as HTML, transcribed from the print menu.
+  Tap-to-call, directions / Maps, Instagram.
+  Favicon, Open Graph tags, compressed images.
+  PT first, then EN and ES (locals + visitors, many Spanish).
+
+v1 IS NOT
+  Merch or payments.
+  Table-booking widgets (phone / Instagram / walk-in until needed).
+  Blog, events CMS, newsletter.
+  Recreating the brand archive on the web.
+  Online ordering.
+  Framework theatre (no React/Next unless we later need i18n/CMS).
+
+Food
+  Include only if still served and we have a current carta.
+  Ignore all menus under _theFosterPub/_cartas/. Those are old.
+
+
+================================================================
+3. MENU SOURCE OF TRUTH
+================================================================
+
+ONLY this file is the drinks menu:
+
+  FosterPub_MenuBebidas_FINAL_para_impressao.pdf
+  (project root)
+
+Do not use, scrape, or display:
+  _theFosterPub/_cartas/          (ODT + PDF drafts)
+  Placeholder 0,00 € lists
+  Any “signature” list invented for the homepage that drifts
+  from the paper
+
+Homepage: a short grid of signatures pulled FROM that PDF.
+Menu page or #menu: the full carta as HTML (or a compressed PDF
+as a fallback download — never ship the 22 MB print file as the
+page).
+
+When the paper menu changes, the HTML changes. Same day if possible.
+
+
+================================================================
+4. BRAND (FROM THE KIT)
+================================================================
+
+Name        The Foster Pub
+Mark        Vertical oval: THE / Foster (blackletter) / PUB
+Slogans     “We Love Beer”
+            “Where elegance meets good taste”
+
+Colour      Forest green  #0F3D2E
+            Gold          #C9A86A
+            Black         #000000
+            White         #FFFFFF
+
+            There is no “amber” in this kit. Do not invent one.
+
+Type        UI / body:  Montserrat  (_theFosterPub/_fonts)
+            Headings:   Playfair Display
+            Wordmark:   use the SVG. Do not fake “Foster” with a
+            random blackletter unless Page Bash is licensed/subsetted.
+
+Logo files to use on the web (copy into site/assets, do not link
+into the brand kit from production):
+
+  Mark + slogan, light on dark:
+    _theFosterPub/_vector/_svg/_fullLogo/_whiteLogoSlogan.svg
+    _theFosterPub/_vector/_svg/_fullLogo/_goldLogoSlogan.svg
+  Mark only:
+    _theFosterPub/_vector/_svg/_whiteLogo.svg
+    _theFosterPub/_vector/_svg/_goldLogo.svg
+
+Photos: real room and beer. The Facebook cover is not hero-grade.
+Mockups are for print/press, not the live site.
+
+
+================================================================
+5. FOLDER RULES
+================================================================
+
+Workspace: TheFosterPub_PROJ (this repo), not _theFosterPub alone.
+
+_theFosterPub/     brand kit (logos, fonts, press, mockups). Do not deploy.
+site/              the website. This is what gets hosted.
+
+  site/
+    index.html
+    menu.html          (or one long page with #menu — either is fine)
+    styles.css
+    assets/
+      logo (SVG)
+      photos (compressed JPG/WebP)
+      fonts (only the weights we actually use)
+    favicon + apple-touch-icon
+    robots.txt
+    (optional) og-image.jpg
+
+Never drag the whole project or _theFosterPub to Netlify.
+That would ship EPS, font zips, press kit, old cartas, and the
+22 MB print PDF.
+
+
+================================================================
+6. STACK AND BUILD
+================================================================
+
+Stack
+  Semantic HTML + CSS. Small JS only if needed (mobile nav).
+  No WordPress, no GoDaddy, no CMS for v1.
+
+How we work in Cursor
+  Agent mode, on the site/ folder.
+  Review diffs. Do not Accept All blindly.
+  Preview with a local static server or Cursor’s browser — not
+  “Reveal in Finder → double-click index.html”.
+  Treat the agent as a fast junior: we own brand, content, NAP,
+  and structure; it writes files.
+
+Languages (locked)
+  Portuguese (default), English, Spanish. Same facts in all three.
+
+Content collected (do not block build)
+  GBP name: The Foster Pub
+  Address, phone, Instagram, November hours, drinks-only, photos.
+
+NAP (name, address, phone) on the site must match GBP character
+for character.
+
+
+================================================================
+7. DOMAIN, HOSTING, DISTRIBUTION
+================================================================
+
+Domain
+  Prefer thefosterpub.pt if the pub can register .pt (NIF /
+  Portuguese entity). Otherwise thefosterpub.com, with
+  “Aveiro · Praça do Peixe” on every page.
+  Cloudflare as registrar + DNS is the clean default.
+  Amen.pt / Dominios.pt if we specifically need .pt through them.
+  ~€10–15 / year.
+
+Hosting
+  Netlify or Vercel, free tier, static.
+  Connect the git repo. Deploy only site/.
+  Drag-and-drop is acceptable once for a first smoke URL, not
+  as the update path.
+
+After go-live (same day)
+  Google Business Profile → Website field = custom domain
+  Instagram bio → same URL
+  Hours and address on GBP = hours and address on the site
+  Structured data for LocalBusiness (name, address, hours, geo)
+  Tap-to-call + directions on mobile
+
+Updates
+  Menu or hours change in git → push → host rebuilds.
+  No folder overwrite in the Netlify UI.
+
+
+================================================================
+8. LEGAL / QUALITY BAR
+================================================================
+
+Footer: address, and NIF if required for a PT business site.
+Privacy note only if we add analytics. No cookie banner until
+there is a tracker. Skip analytics for launch if it delays us.
+
+Accessibility: contrast on green/gold that actually reads;
+tap targets for call/maps; no text baked only into images
+for hours or address.
+
+Performance: compressed images, SVG logo, no 22 MB PDF.
+
+
+================================================================
+9. BUILD ORDER
+================================================================
+
+  1. Create site/ and copy only the logos/fonts we need.
+  2. index.html skeleton: hero, hours, location, vibe,
+     signatures, footer with call/maps/Instagram.
+  3. Transcribe the final drinks PDF into menu HTML.
+  4. PT / EN / ES on the same facts.
+  5. Polish mobile, OG tags, favicon.
+  6. Git → Netlify/Vercel → custom domain.
+  7. GBP + Instagram.
+
+Locked decisions live in this file. If something here and the
+code disagree, change the code — or explicitly amend this brief.

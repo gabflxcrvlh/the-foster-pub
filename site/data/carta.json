@@ -1,0 +1,779 @@
+{
+  "note": {
+    "pt": "Todos os preços incluem IVA à taxa legal em vigor. Em caso de alergia ou intolerância alimentar, solicite informação aos nossos colaboradores.",
+    "en": "All prices include VAT at the legal rate. If you have a food allergy or intolerance, please ask our team.",
+    "es": "Todos los precios incluyen IVA al tipo legal vigente. En caso de alergia o intolerancia alimentaria, consulte a nuestro equipo."
+  },
+  "categories": [
+    {
+      "id": "classicos",
+      "title": {
+        "pt": "Cocktails clássicos",
+        "en": "Classic cocktails",
+        "es": "Cócteles clásicos"
+      },
+      "items": [
+        {
+          "name": "Caipirinha",
+          "detail": {
+            "pt": "Cachaça, lima fresca, açúcar e gelo picado. Go Fruity: morango ou maracujá. Go Black: vodka preta.",
+            "en": "Cachaça, fresh lime, sugar and crushed ice. Go Fruity: strawberry or passion fruit. Go Black: black vodka.",
+            "es": "Cachaça, lima fresca, azúcar y hielo picado. Go Fruity: fresa o maracuyá. Go Black: vodka negra."
+          },
+          "price": 9,
+          "priceLabel": "9 €"
+        },
+        {
+          "name": "Mojito",
+          "detail": {
+            "pt": "Rum branco, hortelã fresca, sumo de lima, açúcar e água com gás.",
+            "en": "White rum, fresh mint, lime juice, sugar and soda water.",
+            "es": "Ron blanco, menta fresca, zumo de lima, azúcar y agua con gas."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Espresso Martini",
+          "detail": {
+            "pt": "Vodka, café espresso fresco, licor de café e xarope de açúcar.",
+            "en": "Vodka, fresh espresso, coffee liqueur and sugar syrup.",
+            "es": "Vodka, café espresso fresco, licor de café y jarabe de azúcar."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Pornstar Martini",
+          "detail": {
+            "pt": "Vodka, licor e polpa de maracujá, lima fresca, xarope de baunilha e clara de ovo. Acompanha shot de espumante.",
+            "en": "Vodka, passion-fruit liqueur and pulp, fresh lime, vanilla syrup and egg white. Served with a sparkling-wine shot.",
+            "es": "Vodka, licor y pulpa de maracuyá, lima fresca, jarabe de vainilla y clara de huevo. Se sirve con un chupito de espumoso."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Whiskey Sour",
+          "detail": {
+            "pt": "Bourbon whiskey, sumo de limão fresco, xarope de açúcar, clara de ovo e Angostura bitters.",
+            "en": "Bourbon whiskey, fresh lemon juice, sugar syrup, egg white and Angostura bitters.",
+            "es": "Whiskey bourbon, zumo de limón fresco, jarabe de azúcar, clara de huevo y Angostura bitters."
+          },
+          "price": 10.5,
+          "priceLabel": "10,5 €"
+        },
+        {
+          "name": "Beirão Sour",
+          "detail": {
+            "pt": "Licor Beirão, sumo de lima fresco, clara de ovo e Angostura bitters.",
+            "en": "Licor Beirão, fresh lime juice, egg white and Angostura bitters.",
+            "es": "Licor Beirão, zumo de lima fresco, clara de huevo y Angostura bitters."
+          },
+          "price": 8.5,
+          "priceLabel": "8,5 €"
+        },
+        {
+          "name": "Piña Colada",
+          "detail": {
+            "pt": "Rum branco, ananás fresco, creme de coco, sumo de lima e xarope de açúcar.",
+            "en": "White rum, fresh pineapple, coconut cream, lime juice and sugar syrup.",
+            "es": "Ron blanco, piña fresca, crema de coco, zumo de lima y jarabe de azúcar."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Negroni",
+          "detail": {
+            "pt": "Gin, Campari e vermute tinto doce.",
+            "en": "Gin, Campari and sweet red vermouth.",
+            "es": "Ginebra, Campari y vermú rojo dulce."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Old Fashioned",
+          "detail": {
+            "pt": "Whiskey/Bourbon, xarope de açúcar, Angostura bitters e casca de laranja.",
+            "en": "Whiskey/bourbon, sugar syrup, Angostura bitters and orange peel.",
+            "es": "Whiskey/bourbon, jarabe de azúcar, Angostura bitters y piel de naranja."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Margarita",
+          "detail": {
+            "pt": "Tequila 100% agave, licor Triple Sec, sumo de lima fresca e rebordo de sal.",
+            "en": "100% agave tequila, Triple Sec, fresh lime juice and a salted rim.",
+            "es": "Tequila 100% agave, Triple Sec, zumo de lima fresca y borde de sal."
+          },
+          "price": 10,
+          "priceLabel": "10 €"
+        }
+      ]
+    },
+    {
+      "id": "sem-alcool",
+      "title": {
+        "pt": "Cocktails sem álcool",
+        "en": "Alcohol-free cocktails",
+        "es": "Cócteles sin alcohol"
+      },
+      "items": [
+        {
+          "name": "Virgin Piña Colada",
+          "detail": {
+            "pt": "Ananás, sumo de ananás, creme de coco e sumo de lima fresca.",
+            "en": "Pineapple, pineapple juice, coconut cream and fresh lime juice.",
+            "es": "Piña, zumo de piña, crema de coco y zumo de lima fresca."
+          },
+          "price": 8,
+          "priceLabel": "8 €"
+        },
+        {
+          "name": "Miami No Vice",
+          "detail": {
+            "pt": "Camada de creme de ananás e coco com topo aveludado de puré de morango e lima.",
+            "en": "A layer of pineapple-and-coconut cream with a velvety strawberry-and-lime purée on top.",
+            "es": "Capa de crema de piña y coco con un velo de puré de fresa y lima."
+          },
+          "price": 8,
+          "priceLabel": "8 €"
+        },
+        {
+          "name": "Espresso No-Tini",
+          "detail": {
+            "pt": "Café espresso fresco duplo, xarope de baunilha e clara de ovo.",
+            "en": "Double fresh espresso, vanilla syrup and egg white.",
+            "es": "Café espresso fresco doble, jarabe de vainilla y clara de huevo."
+          },
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Strawberry Velvet Sour",
+          "detail": {
+            "pt": "Puré de morango, sumo de lima fresco, xarope simples e clara de ovo.",
+            "en": "Strawberry purée, fresh lime juice, simple syrup and egg white.",
+            "es": "Puré de fresa, zumo de lima fresco, jarabe simple y clara de huevo."
+          },
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Passion & Mint Sparkler",
+          "detail": {
+            "pt": "Puré de maracujá, lima fresca, hortelã, xarope simples e água com gás.",
+            "en": "Passion-fruit purée, fresh lime, mint, simple syrup and soda water.",
+            "es": "Puré de maracuyá, lima fresca, menta, jarabe simple y agua con gas."
+          },
+          "price": 6,
+          "priceLabel": "6 €"
+        }
+      ]
+    },
+    {
+      "id": "gin",
+      "title": {
+        "pt": "Gin",
+        "en": "Gin",
+        "es": "Ginebra"
+      },
+      "items": [
+        {
+          "name": "Monkey 47",
+          "price": 16,
+          "priceLabel": "16 €"
+        },
+        {
+          "name": "Martin Miller’s",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Hendrik’s",
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Exceptional (Aveiro handcrafted)",
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Nordés",
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Citadelle Rouge",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Bulldog",
+          "price": 7.5,
+          "priceLabel": "7,5 €"
+        },
+        {
+          "name": "Bombay Sapphire",
+          "price": 8.5,
+          "priceLabel": "8,5 €"
+        },
+        {
+          "name": "Seagram’s",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Beefeater",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Beefeater Black",
+          "price": 9,
+          "priceLabel": "9 €"
+        },
+        {
+          "name": "Tanqueray",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Gordon’s",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Gordon’s Pink",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Noshit (Aveiro handcrafted)",
+          "price": 6,
+          "priceLabel": "6 €"
+        }
+      ]
+    },
+    {
+      "id": "whiskey",
+      "title": {
+        "pt": "Whiskey",
+        "en": "Whiskey",
+        "es": "Whisky"
+      },
+      "items": [
+        {
+          "name": "Macallan 12 anos",
+          "price": 18,
+          "priceLabel": "18 €"
+        },
+        {
+          "name": "Macallan 15 anos",
+          "price": 35,
+          "priceLabel": "35 €"
+        },
+        {
+          "name": "Lagavulin 10 anos",
+          "price": 19,
+          "priceLabel": "19 €"
+        },
+        {
+          "name": "Cardhu 12 anos",
+          "price": 13,
+          "priceLabel": "13 €"
+        },
+        {
+          "name": "The Balvenie 12 anos",
+          "price": 18,
+          "priceLabel": "18 €"
+        },
+        {
+          "name": "Talisker 10 anos",
+          "price": 16,
+          "priceLabel": "16 €"
+        },
+        {
+          "name": "Nikka from the Barrel",
+          "price": 16,
+          "priceLabel": "16 €"
+        },
+        {
+          "name": "Jack Daniel’s Old No 7",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Jack Daniel’s Honey",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Jack Daniel’s Fire",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Jack Daniel’s Apple",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Jameson",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Jameson Black",
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Bushmills Original",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Bushmills Black",
+          "price": 8,
+          "priceLabel": "8 €"
+        },
+        {
+          "name": "Johnnie Walker Red Label",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Johnnie Walker Black Label",
+          "price": 9,
+          "priceLabel": "9 €"
+        },
+        {
+          "name": "Old Parr 12 anos",
+          "price": 19,
+          "priceLabel": "19 €"
+        }
+      ]
+    },
+    {
+      "id": "vodka",
+      "title": {
+        "pt": "Vodka",
+        "en": "Vodka",
+        "es": "Vodka"
+      },
+      "items": [
+        {
+          "name": "Beluga",
+          "price": 13,
+          "priceLabel": "13 €"
+        },
+        {
+          "name": "Absolut",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Eristoff",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Eristoff Black",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Noshit",
+          "price": 6.5,
+          "priceLabel": "6,5 €"
+        }
+      ]
+    },
+    {
+      "id": "rum",
+      "title": {
+        "pt": "Rum",
+        "en": "Rum",
+        "es": "Ron"
+      },
+      "items": [
+        {
+          "name": "Planteray XO",
+          "price": 15.5,
+          "priceLabel": "15,5 €"
+        },
+        {
+          "name": "Planteray Cut and Dry",
+          "price": 9.5,
+          "priceLabel": "9,5 €"
+        },
+        {
+          "name": "Planteray 3 Star",
+          "price": 6.5,
+          "priceLabel": "6,5 €"
+        },
+        {
+          "name": "Planteray Original Dark",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Planteray Barbados 5 anos",
+          "price": 8,
+          "priceLabel": "8 €"
+        },
+        {
+          "name": "Plantation Xaymaca",
+          "price": 7.5,
+          "priceLabel": "7,5 €"
+        },
+        {
+          "name": "Plantation Black Cask",
+          "price": 7.5,
+          "priceLabel": "7,5 €"
+        },
+        {
+          "name": "Diplomatico",
+          "price": 11.5,
+          "priceLabel": "11,5 €"
+        },
+        {
+          "name": "Kraken",
+          "price": 9,
+          "priceLabel": "9 €"
+        },
+        {
+          "name": "Canerock",
+          "price": 9.5,
+          "priceLabel": "9,5 €"
+        },
+        {
+          "name": "Bacardi 8 anos",
+          "price": 10,
+          "priceLabel": "10 €"
+        },
+        {
+          "name": "Barceló",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        },
+        {
+          "name": "St Teresa 1796",
+          "price": 20,
+          "priceLabel": "20 €"
+        },
+        {
+          "name": "St Teresa Gran Reserva",
+          "price": 9.5,
+          "priceLabel": "9,5 €"
+        }
+      ]
+    },
+    {
+      "id": "tequila",
+      "title": {
+        "pt": "Tequila",
+        "en": "Tequila",
+        "es": "Tequila"
+      },
+      "items": [
+        {
+          "name": "Olmeca Reposado",
+          "price": 12,
+          "priceLabel": "12 €"
+        },
+        {
+          "name": "Sierra Reposado",
+          "price": 7,
+          "priceLabel": "7 €"
+        },
+        {
+          "name": "Sierra Blanco",
+          "price": 7,
+          "priceLabel": "7 €"
+        }
+      ]
+    },
+    {
+      "id": "brandy",
+      "title": {
+        "pt": "Aguardentes / brandy",
+        "en": "Brandies",
+        "es": "Aguardientes / brandy"
+      },
+      "items": [
+        {
+          "name": "Cognac Pierre Ferrand 1840",
+          "price": 14,
+          "priceLabel": "14 €"
+        },
+        {
+          "name": "CRF Reserva",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        },
+        {
+          "name": "CRF Extra Reserva",
+          "price": 14,
+          "priceLabel": "14 €"
+        },
+        {
+          "name": "Martha’s Vinica",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        },
+        {
+          "name": "Croft",
+          "price": 5,
+          "priceLabel": "5 €"
+        }
+      ]
+    },
+    {
+      "id": "licores",
+      "title": {
+        "pt": "Licores",
+        "en": "Liqueurs",
+        "es": "Licores"
+      },
+      "items": [
+        {
+          "name": "Beirão",
+          "price": 4.5,
+          "priceLabel": "4,5 €"
+        },
+        {
+          "name": "Baileys",
+          "price": 6,
+          "priceLabel": "6 €"
+        },
+        {
+          "name": "Macieira Cream",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        },
+        {
+          "name": "Ginja",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        },
+        {
+          "name": "Amêndoa amarga",
+          "price": 4,
+          "priceLabel": "4 €"
+        },
+        {
+          "name": "Moscatel",
+          "price": 4,
+          "priceLabel": "4 €"
+        },
+        {
+          "name": "Licor de café",
+          "price": 4,
+          "priceLabel": "4 €"
+        },
+        {
+          "name": "Jägermeister",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Licor Giffard",
+          "price": 5.5,
+          "priceLabel": "5,5 €"
+        }
+      ]
+    },
+    {
+      "id": "copo",
+      "title": {
+        "pt": "Vinho a copo",
+        "en": "Wine by the glass",
+        "es": "Vino por copa"
+      },
+      "items": [
+        {
+          "name": "Vinho tinto",
+          "price": 4,
+          "priceLabel": "4 €"
+        },
+        {
+          "name": "Vinho verde",
+          "price": 4,
+          "priceLabel": "4 €"
+        },
+        {
+          "name": "Rosé",
+          "price": 5,
+          "priceLabel": "5 €"
+        },
+        {
+          "name": "Vinho branco",
+          "price": 4,
+          "priceLabel": "4 €"
+        }
+      ]
+    },
+    {
+      "id": "porto",
+      "title": {
+        "pt": "Porto",
+        "en": "Port",
+        "es": "Oporto"
+      },
+      "items": [
+        {
+          "name": "Martha’s Red Tawny",
+          "price": 4.5,
+          "priceLabel": "4,5 €"
+        },
+        {
+          "name": "Martha’s White",
+          "price": 4.5,
+          "priceLabel": "4,5 €"
+        },
+        {
+          "name": "Martha’s 10 anos",
+          "price": 6.5,
+          "priceLabel": "6,5 €"
+        },
+        {
+          "name": "Martha’s 20 anos",
+          "price": 13,
+          "priceLabel": "13 €"
+        }
+      ]
+    },
+    {
+      "id": "espumante",
+      "title": {
+        "pt": "Espumante",
+        "en": "Sparkling wine",
+        "es": "Espumoso"
+      },
+      "items": [
+        {
+          "name": "Lagoa Velha (branco)",
+          "price": 18.5,
+          "priceLabel": "18,5 €"
+        },
+        {
+          "name": "Lagoa Velha Cuvée 2017 (branco)",
+          "price": 60,
+          "priceLabel": "60 €"
+        },
+        {
+          "name": "Lagoa Velha Baga & Touriga Nacional (rosé)",
+          "price": 24,
+          "priceLabel": "24 €"
+        },
+        {
+          "name": "Lagoa Velha Baga",
+          "price": 37,
+          "priceLabel": "37 €"
+        }
+      ]
+    },
+    {
+      "id": "tinto",
+      "title": {
+        "pt": "Vinho tinto",
+        "en": "Red wine",
+        "es": "Vino tinto"
+      },
+      "items": [
+        {
+          "name": "Vinho da casa",
+          "price": 13.5,
+          "priceLabel": "13,5 €"
+        },
+        {
+          "name": "Circa Douro Reserva 2018",
+          "price": 26,
+          "priceLabel": "26 €"
+        },
+        {
+          "name": "Aneto Douro Reserva 2021",
+          "price": 25,
+          "priceLabel": "25 €"
+        },
+        {
+          "name": "Singular Quinta da Lagoa Velha",
+          "price": 18.5,
+          "priceLabel": "18,5 €"
+        }
+      ]
+    },
+    {
+      "id": "branco",
+      "title": {
+        "pt": "Vinho branco",
+        "en": "White wine",
+        "es": "Vino blanco"
+      },
+      "items": [
+        {
+          "name": "Vinho da casa",
+          "price": 13.5,
+          "priceLabel": "13,5 €"
+        },
+        {
+          "name": "Quinta de Santa Cristina Grande Escolha (vinho verde)",
+          "price": 13.5,
+          "priceLabel": "13,5 €"
+        },
+        {
+          "name": "Quinta da Lagoa Velha Reserva",
+          "price": 18.5,
+          "priceLabel": "18,5 €"
+        }
+      ]
+    },
+    {
+      "id": "rose",
+      "title": {
+        "pt": "Rosé",
+        "en": "Rosé",
+        "es": "Rosado"
+      },
+      "items": [
+        {
+          "name": "Quinta de Santa Cristina (Espadeiro Alvarinho)",
+          "price": 20,
+          "priceLabel": "20 €"
+        }
+      ]
+    },
+    {
+      "id": "sangria",
+      "title": {
+        "pt": "Sangria",
+        "en": "Sangria",
+        "es": "Sangría"
+      },
+      "items": [
+        {
+          "name": "Sangria tinto",
+          "price": 20,
+          "priceLabel": "20 €"
+        },
+        {
+          "name": "Sangria branco",
+          "price": 20,
+          "priceLabel": "20 €"
+        },
+        {
+          "name": "Sangria espumante",
+          "price": 25,
+          "priceLabel": "25 €"
+        }
+      ]
+    }
+  ]
+}

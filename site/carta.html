@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="titleCarta">Carta de bebidas — The Foster Pub</title>
+    <meta
+      name="description"
+      data-i18n="metaCarta"
+      content="Carta de bebidas do The Foster Pub: cocktails, espirituosas e vinhos. Praça do Peixe, Aveiro."
+    />
+    <meta name="theme-color" content="#0F3D2E" />
+    <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" sizes="180x180" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Carta de bebidas — The Foster Pub" />
+    <meta
+      property="og:description"
+      content="Carta de bebidas do The Foster Pub: cocktails, espirituosas e vinhos. Praça do Peixe, Aveiro."
+    />
+    <meta property="og:image" content="assets/img/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="pt_PT" />
+    <meta property="og:locale:alternate" content="en_GB" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Carta de bebidas — The Foster Pub" />
+    <meta
+      name="twitter:description"
+      content="Carta de bebidas do The Foster Pub: cocktails, espirituosas e vinhos. Praça do Peixe, Aveiro."
+    />
+    <meta name="twitter:image" content="assets/img/og.jpg" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="page-carta">
+    <a class="skip" href="#conteudo" data-i18n="skip">Saltar para o conteúdo</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <img
+          src="assets/logo/logo-white.svg"
+          width="48"
+          height="64"
+          alt="The Foster Pub"
+        />
+      </a>
+      <div class="header-tools">
+        <nav class="nav" data-i18n-aria="navSections" aria-label="Secções">
+          <a class="nav-extra" href="index.html" data-i18n="navHome">Início</a>
+          <a class="nav-extra" href="index.html#horario" data-i18n="navHours">Horário</a>
+          <a href="carta.html" aria-current="page" data-i18n="navCarta">Carta</a>
+          <a class="nav-extra" href="index.html#chegar" data-i18n="navArrive">Chegar</a>
+        </nav>
+        <nav class="lang" data-i18n-aria="langNav" aria-label="Idioma">
+          <button type="button" data-lang="pt">PT</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" data-lang="en">EN</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" data-lang="es">ES</button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" class="carta">
+      <header class="carta__intro section">
+        <h1 data-i18n="cartaHeading">Carta de bebidas</h1>
+        <p class="prose" data-carta-note>
+          Todos os preços incluem IVA à taxa legal em vigor.
+        </p>
+      </header>
+
+      <nav class="carta-jump" data-i18n-aria="cartaCats" aria-label="Categorias" data-carta-nav></nav>
+
+      <p class="carta-fallback" data-carta-fallback hidden>
+        <span data-i18n="cartaFallback"
+          >A carta não carregou. Confirme o horário connosco por telefone:</span
+        >
+        <a href="tel:+351963768229">+351 963 768 229</a>.
+      </p>
+
+      <div class="carta__list" data-carta-list></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        The Foster Pub · Largo da Praça do Peixe n.º 1/2, 3800-273 Aveiro ·
+        <a href="tel:+351963768229">+351 963 768 229</a>
+      </p>
+    </footer>
+
+    <div class="dock" data-i18n-aria="quickActions" aria-label="Ações rápidas">
+      <a href="tel:+351963768229" data-i18n="call">Ligar</a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=The+Foster+Pub+Largo+da+Pra%C3%A7a+do+Peixe+1%2F2+Aveiro"
+        data-i18n="directions"
+        >Como chegar</a
+      >
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/carta.js"></script>
+  </body>
+</html>

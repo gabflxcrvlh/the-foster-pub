@@ -1,0 +1,91 @@
+THE FOSTER PUB — ROADMAP TO LIVE
+17 Nov 2026
+
+This is the shared course. The brief (TheFosterPub_Website_Brief_v1.txt)
+is the rulebook. This file is the voyage: where we are going, in what
+order, and what “up” means. Details can flex; intention should not.
+
+
+WHERE WE ARE GOING
+  A phone-first site that answers, in under 30 seconds:
+  are they open, where is it, what’s the vibe, what’s on the carta,
+  how do I get there / call.
+
+  Languages (locked): Portuguese, English, Spanish.
+  Portuguese first (locals). English and Spanish for visitors.
+  Same facts in all three. No fourth language in v1.
+
+  “The site is up” means: a real URL (custom domain if we have it,
+  otherwise a Netlify/Vercel URL), hours and address matching Google,
+  menu readable on a phone, Instagram + GBP pointing at it.
+
+
+ALREADY DONE
+  Purpose signed off.
+  NAP locked (The Foster Pub · Largo da Praça do Peixe n.º 1/2,
+  3800-273 Aveiro · +351 963 768 229).
+  Instagram locked.
+  Hours locked for November (Tue–Sat 16:00–02:00, closed Sun–Mon),
+  stored so they are easy to change later.
+  Drinks only. Paper menu is the source of truth.
+  Brand kit + 14 website photos chosen and named.
+  Food is off. AI crowd photo is out.
+
+
+THE STEPS
+  (somewhat loose on purpose — we stay on this heading)
+
+1. Scaffold
+   Make a site/ folder. Bring in logo, fonts, and the photos we
+   kept — converted for the web, not the raw HEICs. Hours in one
+   small data file. Do not deploy the brand archive.
+
+2. Homepage in Portuguese
+   Hero (square at night), open/closed + hours, address, vibe,
+   a handful of signatures, tap-to-call, maps, Instagram.
+   Dark, green and gold, oval mark. Mobile first.
+
+3. Carta
+   Transcribe the final drinks PDF into HTML. Homepage signatures
+   come from that carta, not a made-up list. No 22 MB PDF as the page.
+
+4. English and Spanish
+   Same pages, same facts. Visitor can switch language. Portuguese
+   remains the default.
+
+5. Look-and-feel pass
+   Check the phone. Tighten type, photos, contrast. Favicon and
+   share image so WhatsApp/Instagram links look like the pub.
+
+6. You walk it
+   Open it locally (or a preview URL). Tap every button. Correct
+   copy, hours, and anything that feels off. We do not launch on
+   first generate.
+
+7. Put it on the internet
+   Host the site/ folder (Netlify or Vercel). Git connected so
+   later edits are a push, not a drag-and-drop of the whole Mac
+   folder.
+
+8. Real address
+   Buy and attach a domain when ready (.pt if the business can
+   register it, otherwise .com). Until then the host URL is enough
+   to test.
+
+9. Point the world at it
+   Paste the URL into Google Business Profile and the Instagram
+   bio. Hours and name on Google must match the site. Same day
+   as the URL going public.
+
+10. Live, then quiet
+    Menu or hours change: edit the files, push, site updates.
+    No blog, no booking widget, no shop in this voyage.
+
+
+NOT THIS TRIP
+  Online orders, table widgets, merch, events CMS, analytics if
+  they slow us down, fake photos of people, the old _cartas menus.
+
+
+NEXT MOVE
+  After this file is agreed: start step 1 (scaffold site/).

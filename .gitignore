@@ -1,0 +1,9 @@
+.DS_Store
+.cursor/
+
+# Brand kit, print menu, camera masters — not the live site
+_theFosterPub/
+FosterPub_Shots_website/
+FosterPub_MenuBebidas_FINAL_para_impressao.pdf
+*.heic
+*.HEIC
