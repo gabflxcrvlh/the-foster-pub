@@ -6,6 +6,104 @@
   },
   "categories": [
     {
+      "id": "torneira",
+      "title": {
+        "pt": "Cerveja de torneira",
+        "en": "Beer on tap",
+        "es": "Cerveza de barril"
+      },
+      "items": [
+        {
+          "name": "Estrella Galicia Especial",
+          "sizes": [
+            {
+              "label": {
+                "pt": "Meio copo",
+                "en": "Half pint",
+                "es": "Media pinta"
+              },
+              "price": 2.5,
+              "priceLabel": "2,50 €"
+            },
+            {
+              "label": {
+                "pt": "Pint",
+                "en": "Pint",
+                "es": "Pinta"
+              },
+              "price": 5,
+              "priceLabel": "5 €"
+            }
+          ]
+        },
+        {
+          "name": "1906 Reserva Especial",
+          "sizes": [
+            {
+              "label": {
+                "pt": "Meio copo",
+                "en": "Half pint",
+                "es": "Media pinta"
+              },
+              "price": 4.5,
+              "priceLabel": "4,50 €"
+            },
+            {
+              "label": {
+                "pt": "Pint",
+                "en": "Pint",
+                "es": "Pinta"
+              },
+              "price": 5.5,
+              "priceLabel": "5,50 €"
+            }
+          ]
+        },
+        {
+          "name": "O’Hara’s Irish Stout",
+          "sizes": [
+            {
+              "label": {
+                "pt": "Pint",
+                "en": "Pint",
+                "es": "Pinta"
+              },
+              "price": 6,
+              "priceLabel": "6 €"
+            }
+          ]
+        },
+        {
+          "name": "O’Hara’s 51st State IPA",
+          "sizes": [
+            {
+              "label": {
+                "pt": "Pint",
+                "en": "Pint",
+                "es": "Pinta"
+              },
+              "price": 6,
+              "priceLabel": "6 €"
+            }
+          ]
+        },
+        {
+          "name": "Delirium Tremens",
+          "sizes": [
+            {
+              "label": {
+                "pt": "Pint",
+                "en": "Pint",
+                "es": "Pinta"
+              },
+              "price": 9.5,
+              "priceLabel": "9,50 €"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "classicos",
       "title": {
         "pt": "Cocktails clássicos",
@@ -172,6 +270,366 @@
           },
           "price": 6,
           "priceLabel": "6 €"
+        }
+      ]
+    },
+    {
+      "id": "garrafa",
+      "title": {
+        "pt": "Cerveja de garrafa",
+        "en": "Bottled beer",
+        "es": "Cerveza de botella"
+      },
+      "items": [
+        {
+          "name": "Duvel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Duvel 6.66",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Duvel Tripel Hop Cashmere",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Duvel Tripel Hop Citra",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Gulden Draak Classic",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Gulden Draak 9000",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Kwak",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.9,
+          "priceLabel": "8,90 €"
+        },
+        {
+          "name": "La Chouffe",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 7.5,
+          "priceLabel": "7,50 €"
+        },
+        {
+          "name": "Mc Chouffe",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 7.5,
+          "priceLabel": "7,50 €"
+        },
+        {
+          "name": "Chouffe Cherry",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 7.5,
+          "priceLabel": "7,50 €"
+        },
+        {
+          "name": "Chouffe IPA",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 7.5,
+          "priceLabel": "7,50 €"
+        },
+        {
+          "name": "Chimay Rouge",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.5,
+          "priceLabel": "8,50 €"
+        },
+        {
+          "name": "Chimay Bleue",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.5,
+          "priceLabel": "8,50 €"
+        },
+        {
+          "name": "Chimay Blanche",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.5,
+          "priceLabel": "8,50 €"
+        },
+        {
+          "name": "Chimay 150 Vert",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.5,
+          "priceLabel": "8,50 €"
+        },
+        {
+          "name": "Insel Baltic Gose",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Insel Baltic Stout",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Insel Snorkelers Sea Salt IPA",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Tripel Karmeliet",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8.5,
+          "priceLabel": "8,50 €"
+        },
+        {
+          "name": "Guinness Special Export",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9,
+          "priceLabel": "9,00 €"
+        },
+        {
+          "name": "Bush Ambrée Caractère",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "La Trappe Dubbel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "La Trappe Tripel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "La Trappe Quadrupel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Straffe Hendrik Tripel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 10,
+          "priceLabel": "10,00 €"
+        },
+        {
+          "name": "Straffe Hendrik Quadrupel",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 10,
+          "priceLabel": "10,00 €"
+        },
+        {
+          "name": "Erdinger Weissbier",
+          "detail": {
+            "pt": "Garrafa 50 cl",
+            "en": "50 cl bottle",
+            "es": "Botella 50 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Erdinger Dunkel",
+          "detail": {
+            "pt": "Garrafa 50 cl",
+            "en": "50 cl bottle",
+            "es": "Botella 50 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
+        },
+        {
+          "name": "Erdinger Pikantus",
+          "detail": {
+            "pt": "Garrafa 50 cl",
+            "en": "50 cl bottle",
+            "es": "Botella 50 cl"
+          },
+          "price": 9,
+          "priceLabel": "9,00 €"
+        },
+        {
+          "name": "Erdinger Alkoholfrei",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 5,
+          "priceLabel": "5,00 €"
+        },
+        {
+          "name": "Delirium Tremens",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Delirium Red",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Delirium Nocturnum",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Delirium Argentum",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 9.5,
+          "priceLabel": "9,50 €"
+        },
+        {
+          "name": "Kerel Kaishaku",
+          "detail": {
+            "pt": "Garrafa 33 cl",
+            "en": "33 cl bottle",
+            "es": "Botella 33 cl"
+          },
+          "price": 8,
+          "priceLabel": "8,00 €"
         }
       ]
     },

@@ -551,6 +551,33 @@ a {
   white-space: nowrap;
 }
 
+.menu-item__sizes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: right;
+  color: var(--gold);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.menu-item__sizes li {
+  white-space: nowrap;
+}
+
+.menu-item__sizes li + li {
+  margin-top: 0.2rem;
+}
+
+.menu-item__sizes span {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 400;
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  margin-right: 0.45rem;
+}
+
 @media (max-width: 519px) {
   .nav-extra {
     display: none;

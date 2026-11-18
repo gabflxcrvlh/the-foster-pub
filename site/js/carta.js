@@ -44,6 +44,28 @@
                 escapeHtml(detailText) +
                 "</p>"
               : "";
+            let priceHtml;
+            if (item.sizes && item.sizes.length) {
+              priceHtml =
+                '<ul class="menu-item__sizes">' +
+                item.sizes
+                  .map(function (size) {
+                    return (
+                      "<li><span>" +
+                      escapeHtml(pick(size.label)) +
+                      "</span> " +
+                      escapeHtml(size.priceLabel) +
+                      "</li>"
+                    );
+                  })
+                  .join("") +
+                "</ul>";
+            } else {
+              priceHtml =
+                '<p class="menu-item__price">' +
+                escapeHtml(item.priceLabel) +
+                "</p>";
+            }
             return (
               '<div class="menu-item">' +
               '<div class="menu-item__text">' +
@@ -52,9 +74,7 @@
               "</h3>" +
               detail +
               "</div>" +
-              '<p class="menu-item__price">' +
-              escapeHtml(item.priceLabel) +
-              "</p>" +
+              priceHtml +
               "</div>"
             );
           })
@@ -77,7 +97,7 @@
     if (cartaData) render(cartaData);
   }
 
-  const cartaPromise = fetch("data/carta.json")
+  const cartaPromise = fetch("data/carta.json", { cache: "no-store" })
     .then(function (res) {
       if (!res.ok) throw new Error(res.status);
       return res.json();

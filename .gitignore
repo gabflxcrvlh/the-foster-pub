@@ -1,5 +1,6 @@
 .DS_Store
 .cursor/
+.netlify/
 
 # Brand kit, print menu, camera masters — not the live site
 _theFosterPub/
