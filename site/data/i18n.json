@@ -3,7 +3,7 @@
     "htmlLang": "pt",
     "titleHome": "The Foster Pub — Aveiro",
     "titleCarta": "Carta de bebidas — The Foster Pub",
-    "metaHome": "The Foster Pub na Praça do Peixe, Aveiro. Cerveja e cocktails. Terça a sábado, 16:00–02:00.",
+    "metaHome": "The Foster Pub na Praça do Peixe, Aveiro. Cerveja e cocktails. Segunda 18:00–01:00, terça e quarta 18:00–02:00, quinta a sábado 16:00–02:00. Domingo encerrado.",
     "metaCarta": "Carta de bebidas do The Foster Pub: cerveja de torneira e de garrafa, cocktails, espirituosas e vinhos. Praça do Peixe, Aveiro.",
     "skip": "Saltar para o conteúdo",
     "navSections": "Secções",
@@ -46,13 +46,13 @@
     "openRange": "Aberto · {range}",
     "opensAt": "Abre às {time}",
     "badgeFallback": "Aberto ou encerrado",
-    "todayFallback": "Terça a sábado, 16:00–02:00"
+    "todayFallback": "Segunda 18:00–01:00 · Terça e quarta 18:00–02:00 · Quinta a sábado 16:00–02:00"
   },
   "en": {
     "htmlLang": "en",
     "titleHome": "The Foster Pub — Aveiro",
     "titleCarta": "Drinks list — The Foster Pub",
-    "metaHome": "The Foster Pub on Praça do Peixe, Aveiro. Beer and cocktails. Tuesday to Saturday, 16:00–02:00.",
+    "metaHome": "The Foster Pub on Praça do Peixe, Aveiro. Beer and cocktails. Monday 18:00–01:00, Tuesday and Wednesday 18:00–02:00, Thursday to Saturday 16:00–02:00. Closed Sunday.",
     "metaCarta": "Drinks at The Foster Pub: beer on tap and in bottle, cocktails, spirits and wine. Praça do Peixe, Aveiro.",
     "skip": "Skip to content",
     "navSections": "Sections",
@@ -95,13 +95,13 @@
     "openRange": "Open · {range}",
     "opensAt": "Opens at {time}",
     "badgeFallback": "Open or closed",
-    "todayFallback": "Tuesday to Saturday, 16:00–02:00"
+    "todayFallback": "Monday 18:00–01:00 · Tuesday and Wednesday 18:00–02:00 · Thursday to Saturday 16:00–02:00"
   },
   "es": {
     "htmlLang": "es",
     "titleHome": "The Foster Pub — Aveiro",
     "titleCarta": "Carta de bebidas — The Foster Pub",
-    "metaHome": "The Foster Pub en Praça do Peixe, Aveiro. Cerveza y cócteles. De martes a sábado, 16:00–02:00.",
+    "metaHome": "The Foster Pub en Praça do Peixe, Aveiro. Cerveza y cócteles. Lunes 18:00–01:00, martes y miércoles 18:00–02:00, de jueves a sábado 16:00–02:00. Domingo cerrado.",
     "metaCarta": "Carta de bebidas de The Foster Pub: cerveza de barril y de botella, cócteles, destilados y vinos. Praça do Peixe, Aveiro.",
     "skip": "Saltar al contenido",
     "navSections": "Secciones",
@@ -144,6 +144,6 @@
     "openRange": "Abierto · {range}",
     "opensAt": "Abre a las {time}",
     "badgeFallback": "Abierto o cerrado",
-    "todayFallback": "De martes a sábado, 16:00–02:00"
+    "todayFallback": "Lunes 18:00–01:00 · Martes y miércoles 18:00–02:00 · De jueves a sábado 16:00–02:00"
   }
 }

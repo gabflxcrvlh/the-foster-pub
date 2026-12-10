@@ -140,7 +140,7 @@
       siteData = site;
     })
     .catch(() => {
-      /* Static November hours in the HTML remain visible. */
+      /* Static hours in the HTML remain visible. */
     });
 
   const i18nReady = window.FosterI18n

@@ -14,16 +14,11 @@
   "languages": ["pt", "en", "es"],
   "defaultLanguage": "pt",
   "hours": {
-    "note": {
-      "pt": "Horário de novembro",
-      "en": "November hours",
-      "es": "Horario de noviembre"
-    },
     "timezone": "Europe/Lisbon",
     "weekly": {
-      "mon": null,
-      "tue": { "open": "16:00", "close": "02:00" },
-      "wed": { "open": "16:00", "close": "02:00" },
+      "mon": { "open": "18:00", "close": "01:00" },
+      "tue": { "open": "18:00", "close": "02:00" },
+      "wed": { "open": "18:00", "close": "02:00" },
       "thu": { "open": "16:00", "close": "02:00" },
       "fri": { "open": "16:00", "close": "02:00" },
       "sat": { "open": "16:00", "close": "02:00" },
